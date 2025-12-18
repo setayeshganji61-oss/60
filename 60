@@ -1,0 +1,14 @@
+#include <iostream>
+using namespace std;
+int main()
+{                                        سوال5 فصل4
+int sum=0,x,i=1;
+cout<<"pleas enter an integer number:";
+cin>>x;
+while(i<=x)
+{
+sum=sum+(i*i);
+i++;
+}
+cout<<sum;
+}//and of main
